@@ -15,6 +15,6 @@ v1.0.0 Release 分别提供以下原始文件；未重新制作整合 ZIP，不�
 | `SimpleKeyboard.apk` | 本地未修改 APK，[F-Droid Simple Keyboard](https://f-droid.org/packages/rkr.simplekeyboard.inputmethod/)，6.8 (149)，该页面提供原始源码和构建信息 |
 | `VirtualSoftKeys.apk` | 本地未修改 APK，[F-Droid VirtualSoftKeys](https://f-droid.org/packages/tw.com.daxia.virtualsoftkeys/)，0.2.0.180212.1 (10)，该页面提供原始源码和构建信息 |
 
-教程使用本仓库的 MIT 许可。固件、驱动、工具、Python 和应用保持各自的版权与许可，不适用本仓库的 MIT 许可。mtkclient 附件本身即为对应版本的完整源码；应用的对应源码见上表。
+教程使用本仓库的 AGPL-3.0 许可。固件、驱动、工具、Python 和应用保持各自的版权与许可，不适用本仓库的 AGPL-3.0 许可。mtkclient 附件本身即为对应版本的完整源码；应用的对应源码见上表。
 
 本次未发布工程 ROM、LineageOS、旧工作环境、整合包、个人备份或刷机日志。后续命令行依赖通过 Python 官方包管理工具安装，不包含 Qt 图形界面依赖。

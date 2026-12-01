@@ -324,3 +324,9 @@ platform-tools\adb shell grep MemAvailable /proc/meminfo
 ```
 
 `MemAvailable` 是清理前后的估算可用内存。这个操作不会清除账号、应用数据或文件。退出单个应用时也可以用系统应用详情页的「强行停止」，它会结束该应用的播放、下载及其他进程，直到再次打开。
+
+## 许可证
+
+教程采用 [AGPL-3.0](LICENSE)。第三方文件的许可见 [文件来源与许可](SOURCES.md)。
+
+Copyright (c) 2026 chchaoo
